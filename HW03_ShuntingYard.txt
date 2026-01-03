@@ -1,0 +1,19 @@
+Assignment: HW.03 Shunting Yard Algorithm
+Student Name: AMMAR YASER MOHAMMED
+
+Objective: Convert Infix Expression (e.g., A + B) to Postfix Expression (e.g., AB+)
+
+Algorithm Steps (Shunting Yard):
+1. Initialize an empty stack for operators and an empty string for output.
+2. Read the input expression from left to right.
+3. If the token is an operand (number/letter), add it to the output queue.
+4. If the token is an operator (+, -, *, /):
+   - While there is an operator at the top of the stack with greater or equal precedence, pop it from the stack to the output.
+   - Push the current operator onto the stack.
+5. If the token is '(', push it onto the stack.
+6. If the token is ')', pop operators from the stack to output until '(' is found.
+7. When the expression ends, pop any remaining operators from the stack to the output.
+
+Example:
+Infix: 3 + 4 * 2
+Postfix Result: 3 4 2 * +
